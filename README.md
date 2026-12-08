@@ -47,7 +47,7 @@ Documento e selfie, dados, código e senha redesenhados para quem usa leitor de 
 
 ### Trajetória
 
-- `2026 →` **Product Design Intern** · BRB — Banco de Brasília
+- `2025 →` **Product Design Intern** · BRB — Banco de Brasília
 - `2025` **DBA Intern** · Topocart
 - `até 2028` **Engenharia de Software** · Uniceplac
 
