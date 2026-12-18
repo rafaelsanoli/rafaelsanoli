@@ -2,7 +2,7 @@
 
 Product designer em Brasília. Desenho produtos digitais simples de usar, com atenção a design systems e acessibilidade, e escrevo o código quando o protótipo precisa ser de verdade.
 
-Hoje sou **Product Design Intern no BRB — Banco de Brasília** e estudo **Engenharia de Software** na Uniceplac.
+Hoje sou **Product Design Intern no Banco BRB** e estudo **Engenharia de Software** na Uniceplac.
 Busco posições de **UX/UI e Product Design** em Brasília ou remotas.
 
 **[Portfólio](https://rafaelsanoli.com.br)** · **[LinkedIn](https://www.linkedin.com/in/rafaelsanoli)**
@@ -47,7 +47,7 @@ Documento e selfie, dados, código e senha redesenhados para quem usa leitor de 
 
 ### Trajetória
 
-- `2025 →` **Product Design Intern** · BRB — Banco de Brasília
+- `2025 →` **Product Design Intern** · Banco BRB
 - `2025` **DBA Intern** · Topocart
 - `até 2028` **Engenharia de Software** · Uniceplac
 
