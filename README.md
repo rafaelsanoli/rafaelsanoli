@@ -1,9 +1,9 @@
-<a href="https://rafaelsanoli.com.br"><img src="assets/header.svg" width="100%" alt="rafael oliveira, product designer em Brasília"/></a>
+<a href="https://rafaelsanoli.com.br"><img src="assets/header.svg" width="100%" alt="rafael oliveira, design e código em Brasília"/></a>
 
-Product designer em Brasília. Desenho produtos digitais simples de usar, com atenção a design systems e acessibilidade, e escrevo o código quando o protótipo precisa ser de verdade.
+Design e código em Brasília. Desenho e construo produtos digitais simples de usar, do Figma ao deploy: interface, back-end e a infra que põe tudo no ar.
 
 Hoje sou **Product Design Intern no Banco BRB** e estudo **Engenharia de Software** na Uniceplac.
-Busco posições de **UX/UI e Product Design** em Brasília ou remotas.
+Busco posições de **Product Design, front-end e full stack**, em Brasília ou remotas.
 
 **[Portfólio](https://rafaelsanoli.com.br)** · **[LinkedIn](https://www.linkedin.com/in/rafaelsanoli)**
 
@@ -57,13 +57,15 @@ Documento e selfie, dados, código e senha redesenhados para quem usa leitor de 
 
 ### Ferramentas
 
-**Habilidades** — pesquisa, UX, UI, prototipagem, design systems, acessibilidade, motion<br>
-**Design e IA** — Figma, FigJam, Framer, Claude Design, Claude<br>
-**Produto** — Jira, Notion<br>
-**Código** — React, TypeScript, JavaScript, Angular, Next.js
+**Design** · Figma, FigJam, Framer, Claude Design, Claude, Jira, Notion<br>
+**Front-end** · React, Next.js, Angular, TypeScript, JavaScript, React Native, Tailwind CSS, Jest, Vitest, Cypress<br>
+**Back-end** · Node.js, NestJS, Express, Prisma, TypeORM, Go, Gin, Fiber, Python, Django, FastAPI, REST, GraphQL, gRPC, WebSocket<br>
+**Dados** · PostgreSQL, MySQL, MariaDB, MongoDB, Redis, RabbitMQ, Kafka<br>
+**Infra e DevOps** · AWS (EC2, S3, RDS, Lambda, IAM), Docker, Kubernetes, Helm, Argo CD, Terraform, GitHub Actions, GitLab CI, Jenkins, Linux, Prometheus, Grafana, Sentry<br>
+**Habilidades** · pesquisa, UX, UI, prototipagem, design systems, acessibilidade, motion
 
 <br>
 
 ---
 
-**EN** · Product designer in Brasília, Brazil. I design digital products that are simple to use, with a focus on design systems and accessibility. Product Design Intern at BRB, Software Engineering student, looking for UX/UI and Product Design positions (Brasília or remote).
+**EN** · Design and code in Brasília, Brazil. I design and build digital products that are simple to use, from Figma to deploy: interface, back end and the infrastructure that ships it. Product Design Intern at Banco BRB, Software Engineering student, looking for Product Design, front-end and full stack positions (Brasília or remote).
