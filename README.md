@@ -13,14 +13,26 @@ Busco posições de **Product Design, front-end e full stack**, em Brasília ou 
 
 ### Projetos
 
-**Novo app Nação BRB FLA** · `trabalho no BRB`<br>
+**Novo app Nação BRB FLA** · `trabalho no BRB · app mobile`<br>
 O novo app do banco digital do Flamengo e do Banco BRB: benchmark de 13 bancos, análise de reclamações e um design system completo, evoluindo o app sem afastar quem já usa.
+
+**Pino** · `app mobile · delivery`<br>
+Um app de delivery com status ao vivo que explica atrasos, perda de sinal e problemas no pedido, sem mandar mais notificações.
+
+**Rodada** · `app e web · marketplace`<br>
+Busca e filtros de um marketplace de carros usados: autocompletar, filtros, nenhum resultado, comparação e buscas salvas.
+
+**Maré** · `app mobile · educação`<br>
+Um app de estudo para o ENEM com meta semanal, que traz a pessoa de volta sem cobrança e sem penalizar quem pula um dia.
+
+**Dito** · `web · produto com IA`<br>
+Um app de reuniões com IA em que cada tarefa sugerida mostra a fala que a gerou, e nada vai para a equipe sem revisão.
+
+**Vez** · `app, web e WhatsApp · saúde`<br>
+Agendamento para clínicas: o paciente remarca sozinho e o horário liberado vai na hora para quem está na lista de espera.
 
 **Pix Automático** · `app mobile · pagamentos`<br>
 O total do mês logo na entrada e um cancelamento sem pegadinha, com "cancelar só esta cobrança" separado de "cancelar a autorização". Acerto nas tarefas de 73% para 100% entre as rodadas de teste.
-
-**Design system da fio** · `design system`<br>
-Tokens em três camadas e 22 componentes, com foco no que kits genéricos não resolvem: valor em reais, saldo oculto, linha de transação e código por SMS.
 
 **Painel MEI** · `web · dashboard b2b`<br>
 Um painel para microempreendedores saberem em 10 segundos se vão estourar o limite do MEI, com uma projeção que se apresenta como estimativa.
